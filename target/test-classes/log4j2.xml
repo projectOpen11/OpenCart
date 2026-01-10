@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Configuration status="WARN">
+
+	<!-- Define properties -->
+
+	<Properties>
+		<Property name="basePath">./logs</Property><!-- log files will be stored in this location logs folder -->
+	</Properties>
+
+	<Appenders>
+		<!-- Console Appender -->
+		<Console name="Console" target="SYSTEM_OUT">
+        <PatternLayout  pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n" />
+        </Console>
+
+		<!-- Rolling File Appender using properties -->
+	<RollingFile name="File" fileName="${basePath}/automation.log" filePattern="${basePath}/automation-%d{yyyy-MM-dd}.log">
+         <PatternLayout Pattern="%d(HH:mm:ss.SSS} [%t] %-5level %loggger{36} - %msg%n" />
+         <SizeBasedTriggeringPolicy size="10MB" />
+     </RollingFile>
+
+	</Appenders>
+	
+	
+
+	<Loggers>
+       <!-- Root logger references the console and rolling appenders -->
+       <Root level="Info"><!--here specify the log level -All < Trace  < Debug < Info  < warn  < Error  <Fatal < off-->
+       
+       <AppenderRef ref="Console"/> <!-- if u want to generate logs both console and file then enable this option-->
+       <AppenderRef ref="File"/> <!-- here we have to specify file or console-->
+       
+       </Root>
+     </Loggers>
+
+</Configuration>

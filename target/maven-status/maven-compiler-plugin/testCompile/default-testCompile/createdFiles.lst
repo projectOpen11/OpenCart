@@ -1,0 +1,12 @@
+tests\TC_002_LoginFunctionality.class
+utilities\Excel_utils.class
+pages\LoginPage.class
+tests\TC_001_RegisterFunctionality.class
+utilities\Dataproviders.class
+pages\HomePage.class
+pages\RegisterPage.class
+pages\Basepage.class
+tests\TC_003_LoginDataDriven.class
+utilities\ExtentReportManager.class
+base\Baseclass.class
+pages\MyAccountPage.class
