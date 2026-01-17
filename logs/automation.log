@@ -173,3 +173,8 @@
 2026-01-09 17:39:57,822(HH:mm:ss.SSS} [main] INFO  tests.TC_002_LoginFunctionality.testLogin(TC_002_LoginFunctionality.java:19)oggger - ****** starting TC_002_LoginFunctionality  *****
 2026-01-09 17:40:01,589(HH:mm:ss.SSS} [main] INFO  tests.TC_002_LoginFunctionality.testLogin(TC_002_LoginFunctionality.java:33)oggger - ****** login successful  *****
 2026-01-09 17:40:01,599(HH:mm:ss.SSS} [main] INFO  tests.TC_002_LoginFunctionality.testLogin(TC_002_LoginFunctionality.java:34)oggger - ****** completed TC_002_LoginFunctionality  *****
+2026-01-12 12:32:36,415(HH:mm:ss.SSS} [main] INFO  tests.TC_001_RegisterFunctionality.testRegister(TC_001_RegisterFunctionality.java:21)oggger - ****** starting TC_001_RegisterFunctionality  *****
+2026-01-12 12:32:40,296(HH:mm:ss.SSS} [main] INFO  tests.TC_001_RegisterFunctionality.testRegister(TC_001_RegisterFunctionality.java:43)oggger - ****** completed TC_001_RegisterFunctionality  *****
+2026-01-12 12:32:43,305(HH:mm:ss.SSS} [main] INFO  tests.TC_002_LoginFunctionality.testLogin(TC_002_LoginFunctionality.java:19)oggger - ****** starting TC_002_LoginFunctionality  *****
+2026-01-12 12:32:46,520(HH:mm:ss.SSS} [main] INFO  tests.TC_002_LoginFunctionality.testLogin(TC_002_LoginFunctionality.java:33)oggger - ****** login successful  *****
+2026-01-12 12:32:46,523(HH:mm:ss.SSS} [main] INFO  tests.TC_002_LoginFunctionality.testLogin(TC_002_LoginFunctionality.java:34)oggger - ****** completed TC_002_LoginFunctionality  *****
